@@ -95,6 +95,4 @@ public class triangulo extends Figurageometrica {
                 + ", "
                 + punto3.toString();
     }
-
-}   
-
+    }
